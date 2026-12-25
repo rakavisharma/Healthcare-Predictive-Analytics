@@ -1,0 +1,47 @@
+{
+  "dataset_rows": 1000,
+  "train_rows": 800,
+  "test_rows": 200,
+  "invalid_zero_counts": {
+    "glucose_mg_dl": 7,
+    "blood_pressure_mm_hg": 45,
+    "skin_thickness_mm": 264,
+    "insulin_mu_ml": 468,
+    "bmi": 8
+  },
+  "invalid_zero_cells": 792,
+  "rows_with_invalid_zeros": 628,
+  "duplicate_rows": 0,
+  "baseline": {
+    "Accuracy": 0.64,
+    "Recall": 0.0,
+    "Precision": 0.0,
+    "F1-score": 0.0,
+    "Confusion matrix": [
+      [
+        128,
+        0
+      ],
+      [
+        72,
+        0
+      ]
+    ]
+  },
+  "logistic_regression": {
+    "Accuracy": 0.83,
+    "Recall": 0.7083333333333334,
+    "Precision": 0.796875,
+    "F1-score": 0.75,
+    "Confusion matrix": [
+      [
+        115,
+        13
+      ],
+      [
+        21,
+        51
+      ]
+    ]
+  }
+}
